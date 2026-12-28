@@ -1,0 +1,10 @@
+{
+  "canvas": {"width":1152, "height":920},
+  "layers":[
+    {"type":"image","name":"Paper","source_path":"paper.png","x":0,"y":0,"width":1152,"height":920},
+    {"type":"image","name":"River","source_path":"bridge.png","x":0,"y":0,"width":1152,"height":648},
+    {"type":"text","name":"Edition","x":54,"y":680,"width":690,"height":44,"text_content":"FIELD NOTES    /    01","font_size":24,"font_color":"#ac4625","font_weight":"bold"},
+    {"type":"text","name":"Title","x":49,"y":725,"width":1040,"height":119,"text_content":"Before the first bus","font_size":82,"font_color":"#182841","font_weight":"bold"},
+    {"type":"text","name":"Time","x":50,"y":843,"width":1040,"height":46,"text_content":"04:00    –    05:00      /      A walk along the river","font_size":24,"font_color":"#445878"}
+  ]
+}
